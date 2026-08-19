@@ -1,1 +1,18 @@
-Welcome to the CAPI-Precis wiki!
+# CAPI-Precis wiki
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/atmughrabi/CAPI-Precis/master/02_slides/logo/logo.svg" width="220" alt="CAPI-Precis logo">
+</p>
+
+CAPI-Precis provides the AFU-control layer, host runtime, simulator integration,
+and FPGA build flow. This wiki is the canonical source for the shared
+host/AFU protocol used by AccelGraph.
+
+- [Architecture](Architecture.md) maps the host, WED, AFU-control, CU-control,
+  simulation, and synthesis boundaries.
+- [Accelerator verification](Accelerator-Verification.md) defines the bounded
+  host/accelerator contract.
+- [Deployment runbook](Deployment-Runbook.md) covers launch, failure triage,
+  and evidence collection.
+- [Stabilization plan](https://github.com/atmughrabi/CAPI-Precis/blob/master/docs/stabilization-plan.md)
+  records acceptance criteria and rollout stages.
